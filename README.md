@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/LorexOP/DXT/releases/latest"><img src="https://img.shields.io/github/v/release/LorexOP/DXT?style=for-the-badge&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=7c5cff&labelColor=14152b" alt="версия"></a>
-  <a href="https://github.com/LorexOP/DXT/releases"><img src="https://img.shields.io/github/downloads/LorexOP/DXT/total?style=for-the-badge&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&color=1b8cff&labelColor=14152b" alt="скачиваний"></a>
+  <a href="https://github.com/syedoxe/DXT/releases/latest"><img src="https://img.shields.io/github/v/release/syedoxe/DXT?style=for-the-badge&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=7c5cff&labelColor=14152b" alt="версия"></a>
+  <a href="https://github.com/syedoxe/DXT/releases"><img src="https://img.shields.io/github/downloads/syedoxe/DXT/total?style=for-the-badge&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&color=1b8cff&labelColor=14152b" alt="скачиваний"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-3dd68c?style=for-the-badge&labelColor=14152b&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzdmZDBmZiIgZD0iTTIgMmg5LjV2OS41SDJ6TTEyLjUgMkgyMnY5LjVoLTkuNXpNMiAxMi41aDkuNVYyMkgyek0xMi41IDEyLjVIMjJWMjJoLTkuNXoiLz48L3N2Zz4%3D" alt="Windows">
   <img src="https://img.shields.io/badge/Rust-%D0%BE%D0%B4%D0%B8%D0%BD%20exe-ff8a4c?style=for-the-badge&labelColor=14152b&logo=rust&logoColor=white" alt="Rust">
 </p>
 
 <h3 align="center">
-  <a href="https://github.com/LorexOP/DXT/releases/latest/download/DXT.zip">⬇ Скачать DXT</a>
+  <a href="https://github.com/syedoxe/DXT/releases/latest/download/DXT.zip">⬇ Скачать DXT</a>
 </h3>
 
 ---
@@ -49,7 +49,7 @@
 
 ## Как поставить
 
-1. Скачай **[DXT.zip](https://github.com/LorexOP/DXT/releases/latest/download/DXT.zip)** и распакуй в отдельную папку.
+1. Скачай **[DXT.zip](https://github.com/syedoxe/DXT/releases/latest/download/DXT.zip)** и распакуй в отдельную папку.
 2. Запусти `DXT.exe` — он сам найдёт Доту и подключит интеграцию.
 3. В Доте: режим окна **«Окно без рамки»**. Подробности — в «Как пользоваться.txt» внутри архива.
 
@@ -59,4 +59,4 @@ DXT **не лезет в память игры** и ничего в неё не 
 официальную интеграцию Game State Integration, консоль Доты и публичные API (OpenDota, STRATZ, Valve).
 Всё хранится у тебя на компе, рядом с `DXT.exe`.
 
-<p align="center"><sub>Сделано <a href="https://github.com/LorexOP">syedoxe</a></sub></p>
+<p align="center"><sub>Сделано <a href="https://github.com/syedoxe">syedoxe</a></sub></p>
